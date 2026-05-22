@@ -10,16 +10,16 @@ namespace DeunaImpulsa360.Data
         {
         }
 
-        public DbSet<Usuario> Usuarios => Set<Usuario>();
-        public DbSet<CategoriaNegocio> CategoriasNegocio => Set<CategoriaNegocio>();
-        public DbSet<Negocio> Negocios => Set<Negocio>();
-        public DbSet<ItemNegocio> ItemsNegocio => Set<ItemNegocio>();
-        public DbSet<Venta> Ventas => Set<Venta>();
-        public DbSet<DetalleVenta> DetallesVenta => Set<DetalleVenta>();
-        public DbSet<Promocion> Promociones => Set<Promocion>();
-        public DbSet<GiroRuleta> GirosRuleta => Set<GiroRuleta>();
-        public DbSet<Recompensa> Recompensas => Set<Recompensa>();
-        public DbSet<AlertaNegocio> AlertasNegocio => Set<AlertaNegocio>();
+        public DbSet<Usuario> Usuarios { get; set; }
+        public DbSet<CategoriaNegocio> CategoriasNegocio { get; set; }
+        public DbSet<Negocio> Negocios { get; set; }
+        public DbSet<ItemNegocio> ItemsNegocio { get; set; }
+        public DbSet<Venta> Ventas { get; set; }
+        public DbSet<DetalleVenta> DetallesVenta { get; set; }
+        public DbSet<Promocion> Promociones { get; set; }
+        public DbSet<GiroRuleta> GirosRuleta { get; set; }
+        public DbSet<Recompensa> Recompensas { get; set; }
+        public DbSet<AlertaNegocio> AlertasNegocio { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
